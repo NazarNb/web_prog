@@ -83,6 +83,14 @@
 Повіомлення зі статусом 404
 ![ajnj](/image_screen/im4.png)
 
+## Render
+
+![ajnj](/image_screen/im5.png)
+
+![ajnj](/image_screen/im6.png)
+
+![ajnj](/image_screen/im7.png)
+
 ## Відповіді на контрольні запитання
 
 1. **Для чого Node.js потрібний у цій лабораторній роботі?**
