@@ -72,24 +72,24 @@
 ## Скриншоти виконання
 
 Головний екран сервера (`GET /`)
-![Головний екран сервера](/image_screen/im1.png)
+![Головний екран сервера](image_screen/im1.png)
 
 Отримання списку всіх датчиків (`GET /api/sensors`)
-![Список всіх датчиків](/image_screen/im2.png)
+![Список всіх датчиків](image_screen/im2.png)
 
 Перевірка обробки 404 помилки (`GET /api/sensors/999`)
-![Обробка 404 помилки](/image_screen/im3.png)
+![Обробка 404 помилки](image_screen/im3.png)
 
-Повіомлення зі статусом 404
-![ajnj](/image_screen/im4.png)
+Повідомлення зі статусом 404
+![Повідомлення 404](image_screen/im4.png)
 
 ## Render
 
-![ajnj](/image_screen/im5.png)
+![Render 1](image_screen/im5.png)
 
-![ajnj](/image_screen/im6.png)
+![Render 2](image_screen/im6.png)
 
-![ajnj](/image_screen/im7.png)
+![Render 3](image_screen/im7.png)
 
 ## Відповіді на контрольні запитання
 
